@@ -28,6 +28,8 @@ jobs:
 
       - name: Prepare Android resources
         run: |
+          mkdir -p app/src/main/java/com/roohu/charge
+          cp Main.java Show.java Watch.java Boot.java app/src/main/java/com/roohu/charge/
           mkdir -p app/src/main/res/drawable-nodpi
           mkdir -p app/src/main/res/raw
           mkdir -p app/src/main/assets
