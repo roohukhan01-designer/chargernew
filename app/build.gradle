@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.roohu.charge'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.roohu.charge'
+        minSdk 26
+        targetSdk 33
+        versionCode 4
+        versionName '1.0'
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile '../AndroidManifest.xml'
+            java.srcDirs = ['..']
+            assets.srcDirs = ['src/main/assets']
+            res.srcDirs = ['src/main/res']
+        }
+    }
+}
