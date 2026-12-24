@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'com.roohu.charge'
+  compileSdk 34
+  defaultConfig { applicationId 'com.roohu.charge'; minSdk 26; targetSdk 33; versionCode 4; versionName '1.0' }
+}
